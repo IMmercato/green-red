@@ -1,1 +1,3 @@
-dependencies: {}
+dependencies:
+  espressif/esp-tflite-micro: '*'
+  espressif/esp32-camera: '*'

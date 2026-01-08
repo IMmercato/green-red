@@ -14,7 +14,7 @@
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
-    "--compile-commands-dir=c:\\Users\\39328\\Desktop\\esp-now\\Sender\\build"
+    "--compile-commands-dir=c:\\Users\\39328\\Desktop\\green-red\\Sender\\build"
   ],
   "idf.flashType": "UART"
 }
